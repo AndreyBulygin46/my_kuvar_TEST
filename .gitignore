@@ -1,0 +1,5 @@
+/.venv
+/.mypy_cache
+/app.db
+/.env
+/backend/__pycache__
